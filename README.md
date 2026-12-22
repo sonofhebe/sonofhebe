@@ -83,7 +83,6 @@ Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App
 </p>
 
 <h3 align="center"><i>“Everything is art.”</i></h3>
-<p align="center">— Jzon</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt=""/>
 
