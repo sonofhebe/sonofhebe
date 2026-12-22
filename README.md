@@ -21,7 +21,7 @@
 
 - 👋 **Wildan**, a.k.a. Jzon — ⚡ fast learner & 🤖 prompt engineer
 - 💻 **Software Engineer** — lead dev team, from system analysis & UI/UX to production servers
-- 🎬 **Founder & Director of [PT Narative Multi Media Group](https://narative.biz.id/)** — running multimedia projects
+- 🎬 **Founder & Director of [PT Narative Multimedia Group](https://narative.biz.id/)** — running multimedia projects
 - 💬 Got an idea worth building? [Let's talk](https://jzn.be)
 
 <details>
