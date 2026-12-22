@@ -1,4 +1,8 @@
-<h1 align="center">Hi, I'm Jzon 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Hi,%20I'm%20Jzon%20👋&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn" alt="Hi, I'm Jzon"/>
+
+<p align="center">
+  <a href="https://jzn.be"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;Founder+%26+Director+of+Narative;Project+Manager+for+multimedia+projects;From+analysis+to+production+servers" alt="Typing SVG"/></a>
+</p>
 
 <p align="center">
   <b>Software Engineer</b> · <b>Founder of Narative</b> · Jakarta, Indonesia<br/>
@@ -66,8 +70,15 @@ Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App
 
 ### 📊 GitHub activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/github-snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/github-snake.svg" alt="Contribution snake"/>
+</picture>
+
 <p>
   <img src="https://streak-stats.demolab.com?user=sonofhebe&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak"/>
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt=""/>
 
 <p align="center"><sub>© Jzon · <a href="https://jzn.be">jzn.be</a></sub></p>
