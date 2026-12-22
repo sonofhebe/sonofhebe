@@ -19,10 +19,20 @@
 
 ### 🧑‍💻 About me
 
-- 👋 **Wildan**, a.k.a. Jzon — fast learner & 🤖 prompt engineer
-- 💻 **Software Engineer** — lead dev team, from system analysis & UI/UX to production servers
-- 🎬 **Founder & Director of [PT Narative Multi Media Group](https://narative.biz.id/)** — running multimedia projects
-- 💬 Got an idea worth building? [Let's talk](https://jzn.be)
+```ts
+const jzon = {
+  name: "Wildan",
+  aka: "Jzon",
+  location: "Jakarta, Indonesia",
+  roles: [
+    "Software Engineer — lead dev team, from system analysis & UI/UX to production",
+    "Founder & Director @ PT Narative Multi Media Group — multimedia projects",
+  ],
+  traits: ["fast learner", "prompt engineer"],
+  website: "https://jzn.be",
+  company: "https://narative.biz.id",
+};
+```
 
 <details>
 <summary><b>🔄 How I work</b></summary>
@@ -38,12 +48,7 @@
 
 Mostly private code — details on **[jzn.be](https://jzn.be)**:
 
-- Order & Product Management System
-- Birohukum · Agen Medsos · Komni.id
-- QuranSantri App
-- WALT — Warehouse Allocation & Logistic Tracker
-- BTMS — Transport Management System
-- ACV — AI Cam Vision
+Order & Product Management System · Birohukum · Agen Medsos · Komni.id · QuranSantri App · WALT · BTMS · ACV (AI Cam Vision)
 
 </details>
 
