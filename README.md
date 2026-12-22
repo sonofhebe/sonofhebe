@@ -16,11 +16,6 @@
   <a href="mailto:i@jzn.be"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDRoMjBhMiAyIDAgMCAxIDIgMnYxMmEyIDIgMCAwIDEtMiAySDJhMiAyIDAgMCAxLTItMlY2YTIgMiAwIDAgMSAyLTJ6bTAgMnYuNWwxMCA2LjI1TDIyIDYuNVY2SDJ6bTIwIDIuODYtOS40NyA1LjkyYTEgMSAwIDAgMS0xLjA2IDBMMiA4Ljg2VjE4aDIwVjguODZ6Ii8+PC9zdmc+" alt="Email"/></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sonofhebe&label=Profile%20views&color=3B82F6&style=flat-square" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/sonofhebe?label=Followers&style=flat-square&color=3B82F6" alt="Followers"/>
-</p>
-
 ---
 
 ### 🧑‍💻 About me
