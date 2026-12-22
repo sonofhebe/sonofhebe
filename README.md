@@ -70,21 +70,6 @@ Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App
 
 ### 📊 GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/github-snake-dark.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/github-snake.svg" alt="Contribution snake"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/pacman-contribution-graph-dark.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/profile-3d-contrib/profile-night-rainbow.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar"/>
-</picture>
-
 <p>
   <img src="https://streak-stats.demolab.com?user=sonofhebe&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak"/>
 </p>
