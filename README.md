@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm JZON 👋</h1>
+<h1 align="center">Hi, I'm Jzon 👋</h1>
 
 <p align="center">
   <b>Software Engineer</b> · <b>Founder of Narative</b> · Jakarta, Indonesia<br/>
@@ -16,7 +16,7 @@
 
 ### 🧑‍💻 About me
 
-- 👋 Real name: **Wildan**, a.k.a. JZON
+- 👋 Real name: **Wildan**, a.k.a. Jzon
 - 💻 **Software Engineer** — leading a development team, from system analysis to production
 - 🎬 **Founder & Director of [PT Narative Multi Media Group](https://narative.biz.id/)** — I run the company and manage its multimedia projects as project manager
 - 🔍 I take part in system analysis and user meetings, design UI/UX in Figma, and plan the architecture
@@ -70,4 +70,4 @@ Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App
   <img src="https://streak-stats.demolab.com?user=sonofhebe&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak"/>
 </p>
 
-<p align="center"><sub>© JZON · <a href="https://jzn.be">jzn.be</a></sub></p>
+<p align="center"><sub>© Jzon · <a href="https://jzn.be">jzn.be</a></sub></p>
