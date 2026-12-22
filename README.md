@@ -129,6 +129,13 @@ Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App
 ### 📊 GitHub activity
 
 <p>
+  <a href="https://github.com/sonofhebe/github-stats"><img src="https://github.com/sonofhebe/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub stats overview"/></a>
+  <a href="https://github.com/sonofhebe/github-stats"><img src="https://github.com/sonofhebe/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="Most used languages"/></a>
+  <a href="https://github.com/sonofhebe/github-stats"><img src="https://github.com/sonofhebe/github-stats/blob/generated/overview.svg#gh-light-mode-only" alt="GitHub stats overview"/></a>
+  <a href="https://github.com/sonofhebe/github-stats"><img src="https://github.com/sonofhebe/github-stats/blob/generated/languages.svg#gh-light-mode-only" alt="Most used languages"/></a>
+</p>
+
+<p>
   <img src="https://streak-stats.demolab.com?user=sonofhebe&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak"/>
 </p>
 
