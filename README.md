@@ -94,8 +94,4 @@ Order & Product Management System · Birohukum · Agen Medsos · Komni.id · Qur
   <img src="https://streak-stats.demolab.com?user=sonofhebe&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak"/>
 </p>
 
-<h3 align="center"><i>“Everything is art.”</i></h3>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt=""/>
-
-<p align="center"><sub>© Jzon · <a href="https://jzn.be">jzn.be</a></sub></p>
+<a href="https://jzn.be"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=170&section=footer&text=Everything%20is%20art.&fontSize=30&fontColor=ffffff&fontAlignY=62&desc=%C2%A9%20Jzon%20%C2%B7%20jzn.be&descSize=13&descAlignY=82&animation=fadeIn" alt="Everything is art. — © Jzon · jzn.be"/></a>
