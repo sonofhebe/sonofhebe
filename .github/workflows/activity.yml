@@ -13,9 +13,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: jamesgeorge007/github-activity-readme@master
+      - name: Build activity list
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          COMMIT_MSG: "Update recent activity"
-          MAX_LINES: 5
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api "users/${{ github.repository_owner }}/events/public?per_page=100" --jq '
+            [ .[] | select(.repo.name != "${{ github.repository }}") |
+              if .type == "PushEvent" then "⬆️ Pushed \(.payload.size // .payload.distinct_size // 1) commit(s) to [\(.repo.name)](https://github.com/\(.repo.name))"
+              elif .type == "CreateEvent" and .payload.ref_type == "repository" then "🎉 Created repository [\(.repo.name)](https://github.com/\(.repo.name))"
+              elif .type == "CreateEvent" then "🌱 Created \(.payload.ref_type) `\(.payload.ref)` in [\(.repo.name)](https://github.com/\(.repo.name))"
+              elif .type == "PullRequestEvent" then "🔀 \(.payload.action | ascii_upcase[0:1] + .[1:]) PR #\(.payload.number) in [\(.repo.name)](https://github.com/\(.repo.name))"
+              elif .type == "IssuesEvent" then "❗ \(.payload.action | ascii_upcase[0:1] + .[1:]) issue #\(.payload.issue.number) in [\(.repo.name)](https://github.com/\(.repo.name))"
+              elif .type == "ReleaseEvent" then "🚀 Released \(.payload.release.tag_name) of [\(.repo.name)](https://github.com/\(.repo.name))"
+              elif .type == "WatchEvent" then "⭐ Starred [\(.repo.name)](https://github.com/\(.repo.name))"
+              else empty end ] | unique_by(.) | .[0:5] | to_entries | map("\(.key+1). \(.value)") | .[]' > activity.md || true
+          [ -s activity.md ] || echo "_No public activity yet._" > activity.md
+          python3 - <<'PY'
+          import re
+          s = open("README.md", encoding="utf-8").read()
+          body = open("activity.md", encoding="utf-8").read().strip()
+          s = re.sub(r"(<!--START_SECTION:activity-->\n).*?(<!--END_SECTION:activity-->)", lambda m: m.group(1) + body + "\n" + m.group(2), s, flags=re.S)
+          open("README.md", "w", encoding="utf-8").write(s)
+          PY
+          rm activity.md
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet README.md || (git commit -am "Update recent activity" && git push)
