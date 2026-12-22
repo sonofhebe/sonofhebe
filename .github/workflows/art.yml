@@ -1,0 +1,59 @@
+name: Generate profile art
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/art.yml", "scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Git Bonsai
+        uses: egorthinks/git-bonsai@v1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          output-dir: assets/bonsai
+          commit: "false"
+
+      - name: GitHub Gravity
+        uses: flycran/github-gravity@v1
+        with:
+          username: ${{ github.repository_owner }}
+          text: JZON
+          output-path: assets/gravity.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Dither Portrait
+        uses: 0xharkirat/dither-portrait@v1
+        with:
+          username: ${{ github.repository_owner }}
+          prefix: assets/portrait
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: GitHub Candles
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          MODE=month OUT=assets/chart-month.svg python scripts/generate_chart.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ls -R assets || true
+          git add assets
+          git diff --cached --quiet || git commit -m "Update profile art"
+          git push
