@@ -14,16 +14,16 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-
-      - uses: abozanona/pacman-contribution-graph@main
-        with:
-          github_user_name: ${{ github.repository_owner }}
 
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
@@ -32,8 +32,8 @@ jobs:
 
       - name: Collect assets
         run: |
-          mkdir -p dist
-          cp -r profile-3d-contrib dist/ || true
+          sudo mkdir -p dist
+          sudo cp -r profile-3d-contrib dist/
           ls -R dist
 
       - uses: crazy-max/ghaction-github-pages@v4
