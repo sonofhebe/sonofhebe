@@ -25,8 +25,8 @@ const jzon = {
   aka: "Jzon",
   location: "Jakarta, Indonesia",
   roles: [
-    "Software Engineer — lead dev team, from system analysis & UI/UX to production",
-    "Founder & Director @ PT Narative Multi Media Group — multimedia projects",
+    "Software Engineer",       // lead dev team: analysis → UI/UX → production
+    "Founder & Director",      // PT Narative Multi Media Group
   ],
   traits: ["fast learner", "prompt engineer"],
   website: "https://jzn.be",
