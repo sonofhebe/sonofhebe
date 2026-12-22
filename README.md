@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Hi,%20I'm%20Jzon%20👋&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn" alt="Hi, I'm Jzon"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=130&section=header&text=Hi,%20I'm%20Jzon%20👋&fontColor=ffffff&fontSize=36&fontAlignY=40&animation=fadeIn" alt="Hi, I'm Jzon"/>
 
 <p align="center">
   <a href="https://jzn.be"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;Founder+%26+Director+of+Narative;Project+Manager;From+analysis+to+production+servers" alt="Typing SVG"/></a>
@@ -28,6 +28,15 @@
 - ⚡ Fast learner & 🤖 prompt engineer — I put AI to work across my whole development workflow
 - 💬 Got an idea worth building? [Let's talk](https://jzn.be).
 
+### 🔄 How I work
+
+`01 Analysis` → `02 UI/UX Design` → `03 System Architecture` → `04 Front-end & Back-end` → `05 Testing (UAT & Security)` → `06 Deployment & Maintenance`
+
+### 💼 Selected client work
+
+Products I've built for clients (mostly private code) — details on **[jzn.be](https://jzn.be)**:
+Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App · WALT (Warehouse Allocation & Logistic Tracker) · BTMS (Transport Management System) · Komni.id · ACV (AI Cam Vision)
+
 ### 🛠️ Tech stack
 
 <p align="center">
@@ -41,10 +50,6 @@
   <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"/>
 </p>
 
-### 🔄 How I work
-
-`01 Analysis` → `02 UI/UX Design` → `03 System Architecture` → `04 Front-end & Back-end` → `05 Testing (UAT & Security)` → `06 Deployment & Maintenance`
-
 <!--
 ### 📌 Featured open-source work
 
@@ -56,11 +61,6 @@
 | [**TikTok Shop Sign Generator**](https://github.com/sonofhebe/tiktok-shop-sign-generator) | Tool to generate TikTok Shop API request signatures · [API docs](https://github.com/sonofhebe/tiktok-shop-sign-generator#usage) | TypeScript |
 | [**Belajar Backend**](https://github.com/sonofhebe/belajar-backend-smkn64) / [**Frontend**](https://github.com/sonofhebe/belajar-frontend-smkn64) | Teaching material for SMKN 64 Jakarta: a simple social media app | Laravel · React |
 -->
-
-### 💼 Selected client work
-
-Products I've built for clients (mostly private code) — details on **[jzn.be](https://jzn.be)**:
-Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App · WALT (Warehouse Allocation & Logistic Tracker) · BTMS (Transport Management System) · Komni.id · ACV (AI Cam Vision)
 
 <!--
 ### ✍️ Writing
