@@ -25,7 +25,7 @@
 - 🎬 **Founder & Director of [PT Narative Multi Media Group](https://narative.biz.id/)** — I run the company and manage its multimedia projects as project manager
 - 🔍 I take part in system analysis and user meetings, design UI/UX in Figma, and plan the architecture
 - 🚀 I deploy and maintain what we build on production Linux servers (Nginx / Apache)
-- 🌱 In my free time I pick up new languages and frameworks — fast learner ⚡
+- ⚡ Fast learner & 🤖 prompt engineer — I put AI to work across my whole development workflow
 - 💬 Got an idea worth building? [Let's talk](https://jzn.be).
 
 <!--
