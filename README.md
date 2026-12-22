@@ -48,7 +48,7 @@
 | [**TransparantPay**](https://github.com/sonofhebe/transparantpay) | Crypto payment gateway with industry-standard API & webhooks — every payment verifiable on-chain | Nuxt 3 · NestJS · PostgreSQL · Prisma · ethers.js |
 | [**Poucher**](https://github.com/sonofhebe/poucher) | E-voucher platform for Indonesian SMEs, with WhatsApp integration | NestJS · Nuxt · PostgreSQL |
 | [**Belp WhatsApp Bot**](https://github.com/sonofhebe/bot-wa) | WhatsApp bot — from a personal multi-AI bot to a multi-tenant SaaS · [demo](https://bot-wa-khaki.vercel.app) | Vue · NestJS · Prisma · Baileys |
-| [**TikTok Shop Sign Generator**](https://github.com/sonofhebe/tiktok-shop-sign-generator) | Tool to generate TikTok Shop API request signatures · [live](https://tiktok-shop-sign-generator.vercel.app) | TypeScript |
+| [**TikTok Shop Sign Generator**](https://github.com/sonofhebe/tiktok-shop-sign-generator) | Tool to generate TikTok Shop API request signatures · [API docs](https://github.com/sonofhebe/tiktok-shop-sign-generator#usage) | TypeScript |
 | [**Belajar Backend**](https://github.com/sonofhebe/belajar-backend-smkn64) / [**Frontend**](https://github.com/sonofhebe/belajar-frontend-smkn64) | Teaching material for SMKN 64 Jakarta: a simple social media app | Laravel · React |
 -->
 
