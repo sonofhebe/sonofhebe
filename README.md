@@ -56,11 +56,10 @@ Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App
 - [The Importance of Cybersecurity in the Digital Age](https://jzn.be) — Jan 2025
 - [SMKN64 Jakarta: Backend Tutorial](https://jzn.be) — Laravel + React.js, Jan 2025
 
-### 📊 GitHub stats
+### 📊 GitHub activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sonofhebe&show_icons=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sonofhebe&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
+  <img src="https://streak-stats.demolab.com?user=sonofhebe&hide_border=true&background=00000000" alt="GitHub contribution streak"/>
 </p>
 
 <p align="center"><sub>© JZON · <a href="https://jzn.be">jzn.be</a></sub></p>
