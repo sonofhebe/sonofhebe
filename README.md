@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Wildan — a.k.a. JZON 👋</h1>
+<h1 align="center">Hi, I'm JZON 👋</h1>
 
 <p align="center">
-  <b>Software Engineer</b> · Jakarta, Indonesia<br/>
+  <b>Software Engineer</b> · <b>Founder of Narative</b> · Jakarta, Indonesia<br/>
   From analysis and UI/UX to architecture, code, and production servers — I ship the whole thing.
 </p>
 
@@ -16,26 +16,31 @@
 
 ### 🧑‍💻 About me
 
-- 🏢 Software Engineer at **Narative Group**, leading a small development team
+- 👋 Real name: **Wildan**, a.k.a. JZON
+- 💻 **Software Engineer** — leading a development team, from system analysis to production
+- 🎬 **Founder & Director of [PT Narative Multi Media Group](https://narative.biz.id/)** — I run the company and manage its multimedia projects as project manager
 - 🔍 I take part in system analysis and user meetings, design UI/UX in Figma, and plan the architecture
 - 🚀 I deploy and maintain what we build on production Linux servers (Nginx / Apache)
 - 🌱 In my free time I pick up new languages and frameworks — fast learner ⚡
 - 💬 Got an idea worth building? [Let's talk](https://jzn.be).
 
+<!--
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,php,python,ruby,java,html,css&perline=8" alt="Languages"/><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,php,python,html,css&perline=8" alt="Languages"/><br/>
   <img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,tailwind,bootstrap,jquery&perline=8" alt="Frontend"/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,fastapi,rails,prisma&perline=8" alt="Backend"/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel,fastapi,prisma&perline=8" alt="Backend"/><br/>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=8" alt="Databases"/><br/>
   <img src="https://skillicons.dev/icons?i=linux,nginx,docker,git,github,vercel,figma&perline=8" alt="Tools"/>
 </p>
+-->
 
 ### 🔄 How I work
 
 `01 Analysis` → `02 UI/UX Design` → `03 System Architecture` → `04 Front-end & Back-end` → `05 Testing (UAT & Security)` → `06 Deployment & Maintenance`
 
+<!--
 ### 📌 Featured open-source work
 
 | Project | What it is | Stack |
@@ -45,16 +50,19 @@
 | [**Belp WhatsApp Bot**](https://github.com/sonofhebe/bot-wa) | WhatsApp bot — from a personal multi-AI bot to a multi-tenant SaaS · [demo](https://bot-wa-khaki.vercel.app) | Vue · NestJS · Prisma · Baileys |
 | [**TikTok Shop Sign Generator**](https://github.com/sonofhebe/tiktok-shop-sign-generator) | Tool to generate TikTok Shop API request signatures · [live](https://tiktok-shop-sign-generator.vercel.app) | TypeScript |
 | [**Belajar Backend**](https://github.com/sonofhebe/belajar-backend-smkn64) / [**Frontend**](https://github.com/sonofhebe/belajar-frontend-smkn64) | Teaching material for SMKN 64 Jakarta: a simple social media app | Laravel · React |
+-->
 
 ### 💼 Selected client work
 
 Products I've built for clients (mostly private code) — details on **[jzn.be](https://jzn.be)**:
 Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App · WALT (Warehouse Allocation & Logistic Tracker) · BTMS (Transport Management System) · Komni.id · ACV (AI Cam Vision)
 
+<!--
 ### ✍️ Writing
 
 - [The Importance of Cybersecurity in the Digital Age](https://jzn.be) — Jan 2025
 - [SMKN64 Jakarta: Backend Tutorial](https://jzn.be) — Laravel + React.js, Jan 2025
+-->
 
 ### 📊 GitHub activity
 
