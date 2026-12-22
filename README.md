@@ -19,22 +19,33 @@
 
 ### 🧑‍💻 About me
 
-- 👋 Real name: **Wildan**, a.k.a. Jzon
-- 💻 **Software Engineer** — leading a development team, from system analysis to production
-- 🎬 **Founder & Director of [PT Narative Multi Media Group](https://narative.biz.id/)** — I run the company and manage its multimedia projects as project manager
-- 🔍 I take part in system analysis and user meetings, design UI/UX in Figma, and plan the architecture
-- 🚀 I deploy and maintain what we build on production Linux servers (Nginx / Apache)
-- ⚡ Fast learner & 🤖 prompt engineer — I put AI to work across my whole development workflow
-- 💬 Got an idea worth building? [Let's talk](https://jzn.be).
+- 👋 **Wildan**, a.k.a. Jzon — fast learner & 🤖 prompt engineer
+- 💻 **Software Engineer** — lead dev team, from system analysis & UI/UX to production servers
+- 🎬 **Founder & Director of [PT Narative Multi Media Group](https://narative.biz.id/)** — running multimedia projects
+- 💬 Got an idea worth building? [Let's talk](https://jzn.be)
 
-### 🔄 How I work
+<details>
+<summary><b>🔄 How I work</b></summary>
+<br/>
 
 `01 Analysis` → `02 UI/UX Design` → `03 System Architecture` → `04 Front-end & Back-end` → `05 Testing (UAT & Security)` → `06 Deployment & Maintenance`
 
-### 💼 Selected client work
+</details>
 
-Products I've built for clients (mostly private code) — details on **[jzn.be](https://jzn.be)**:
-Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App · WALT (Warehouse Allocation & Logistic Tracker) · BTMS (Transport Management System) · Komni.id · ACV (AI Cam Vision)
+<details>
+<summary><b>💼 Selected client work</b></summary>
+<br/>
+
+Mostly private code — details on **[jzn.be](https://jzn.be)**:
+
+- Order & Product Management System
+- Birohukum · Agen Medsos · Komni.id
+- QuranSantri App
+- WALT — Warehouse Allocation & Logistic Tracker
+- BTMS — Transport Management System
+- ACV — AI Cam Vision
+
+</details>
 
 ### 🛠️ Tech stack
 
