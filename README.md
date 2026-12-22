@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <b>Software Engineer</b> · <b>Founder of Narative</b> · Jakarta, Indonesia<br/>
   From analysis and UI/UX to architecture, code, and production servers — I ship the whole thing.
 </p>
 
