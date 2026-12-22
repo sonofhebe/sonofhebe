@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jzn.be"><img src="https://img.shields.io/badge/My%20Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My Website"/></a>
+  <a href="https://jzn.be"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/a-wildan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+" alt="LinkedIn"/></a>
   <a href="https://www.instagram.com/sonofhebe/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:i@jzn.be"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDRoMjBhMiAyIDAgMCAxIDIgMnYxMmEyIDIgMCAwIDEtMiAySDJhMiAyIDAgMCAxLTItMlY2YTIgMiAwIDAgMSAyLTJ6bTAgMnYuNWwxMCA2LjI1TDIyIDYuNVY2SDJ6bTIwIDIuODYtOS40NyA1LjkyYTEgMSAwIDAgMS0xLjA2IDBMMiA4Ljg2VjE4aDIwVjguODZ6Ii8+PC9zdmc+" alt="Email"/></a>
@@ -86,3 +86,29 @@ Order & Product Management System · Birohukum · Agen Medsos · Komni.id · Qur
 </p>
 
 <a href="https://jzn.be"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=170&section=footer&text=Everything%20is%20art.&fontSize=30&fontColor=ffffff&fontAlignY=62&desc=jzn.be&descSize=13&descAlignY=82&animation=fadeIn" alt="Everything is art. — jzn.be"/></a>
+
+---
+
+<!-- ===== Candidates — keep what you like, delete the rest ===== -->
+
+#### 1. Dither Portrait
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg"/>
+  <img width="260" src="assets/portrait-light.svg" alt="Dither portrait"/>
+</picture>
+
+#### 2. Git Bonsai
+<img width="320" src="assets/bonsai/bonsai-growth.gif" alt="Git bonsai"/>
+
+#### 3. GitHub Gravity
+<img width="100%" src="assets/gravity.svg" alt="GitHub gravity"/>
+
+#### 4. Terminal ASCII (neofetch)
+<img width="100%" src="https://github-readme-insight-terminal-asci.vercel.app/svg/neofetch?user=sonofhebe&theme=mac&color=1" alt="Terminal neofetch"/>
+
+#### 5. Terminal ASCII (contribution graph)
+<img width="100%" src="https://github-readme-insight-terminal-asci.vercel.app/svg?user=sonofhebe&theme=mac" alt="Terminal contribution graph"/>
+
+#### 6. GitHub Candles
+<img width="100%" src="assets/chart-month.svg" alt="Contribution candlestick chart"/>
+
