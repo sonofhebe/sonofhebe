@@ -81,6 +81,7 @@ Order & Product Management System · Birohukum · Agen Medsos · Komni.id · Qur
 <br/>
 
 <!--START_SECTION:activity-->
+_No public activity yet._
 <!--END_SECTION:activity-->
 
 </details>
