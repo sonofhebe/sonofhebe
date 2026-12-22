@@ -58,9 +58,8 @@ Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App
 
 ### 📊 GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sonofhebe&hide_border=true&theme=github-dark-blue&background=00000000"/>
-  <img src="https://streak-stats.demolab.com?user=sonofhebe&hide_border=true&background=00000000" alt="GitHub contribution streak"/>
-</picture>
+<p>
+  <img src="https://streak-stats.demolab.com?user=sonofhebe&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak"/>
+</p>
 
 <p align="center"><sub>© JZON · <a href="https://jzn.be">jzn.be</a></sub></p>
