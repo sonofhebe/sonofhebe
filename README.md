@@ -76,16 +76,6 @@ Order & Product Management System · Birohukum · Agen Medsos · Komni.id · Qur
 
 ### 📊 GitHub activity
 
-<details>
-<summary><b>⚡ Recent activity</b></summary>
-<br/>
-
-<!--START_SECTION:activity-->
-_No public activity yet._
-<!--END_SECTION:activity-->
-
-</details>
-
 <p>
   <a href="https://github.com/sonofhebe/github-stats"><img src="https://github.com/sonofhebe/github-stats/blob/generated/overview.svg#gh-dark-mode-only" alt="GitHub stats overview"/></a>
   <a href="https://github.com/sonofhebe/github-stats"><img src="https://github.com/sonofhebe/github-stats/blob/generated/languages.svg#gh-dark-mode-only" alt="Most used languages"/></a>
