@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Hi,%20I'm%20Jzon%20👋&fontColor=ffffff&fontSize=52&fontAlignY=38&animation=fadeIn" alt="Hi, I'm Jzon"/>
 
 <p align="center">
-  <a href="https://jzn.be"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;Founder+%26+Director+of+Narative;Project+Manager+for+multimedia+projects;From+analysis+to+production+servers" alt="Typing SVG"/></a>
+  <a href="https://jzn.be"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Engineer;Founder+%26+Director+of+Narative;Project+Manager;From+analysis+to+production+servers" alt="Typing SVG"/></a>
 </p>
 
 <p align="center">
@@ -10,10 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://jzn.be"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/a-wildan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://jzn.be"><img src="https://img.shields.io/badge/My%20Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My Website"/></a>
+  <a href="https://www.linkedin.com/in/a-wildan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+" alt="LinkedIn"/></a>
   <a href="https://www.instagram.com/sonofhebe/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:ahmadwildan.id@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:ahmadwildan.id@gmail.com?subject=Project%20inquiry"><img src="https://img.shields.io/badge/Hire%20Me-22C55E?style=for-the-badge&logo=handshake&logoColor=white" alt="Hire Me"/></a>
 </p>
 
 ---
@@ -75,8 +76,22 @@ Order & Product Management System · Birohukum · Agen Medsos · QuranSantri App
   <img width="100%" src="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/github-snake.svg" alt="Contribution snake"/>
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/pacman-contribution-graph-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/profile-3d-contrib/profile-night-rainbow.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/sonofhebe/sonofhebe/output/profile-3d-contrib/profile-green-animate.svg" alt="3D contribution calendar"/>
+</picture>
+
 <p>
   <img src="https://streak-stats.demolab.com?user=sonofhebe&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub contribution streak"/>
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote"/>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt=""/>
